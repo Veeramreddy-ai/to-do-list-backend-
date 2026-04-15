@@ -1,0 +1,20 @@
+{
+  "todos": [
+    {
+      "task": "I Want to eat noodles",
+      "time": "2:00pm",
+      "id": "1"
+    },
+    {
+      "id": "3",
+      "task": "I Want to go to a Trip of Nature ",
+      "time": "6:00 PM"
+    },
+    {
+      "id": "4",
+      "task": "I Want to Do a task",
+      "time": "8:00 PM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
